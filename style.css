@@ -30,13 +30,13 @@ body {
 }
 
 
-/* CABEÇALHO E NAVEGAÇÃO */
+/* Cabeçalho e Navegação */
 
 .header {
     background-color: var(--cor-fundo);
     width: 100%;
     padding: 1rem 0;
-    position: fixed; /* Fixa o header no topo */
+    position: fixed;
     top: 0;
     left: 0;
     z-index: 1000;
@@ -45,7 +45,7 @@ body {
 
 .navbar {
     display: flex;
-    justify-content: space-between; /* Logo à esquerda, menu à direita */
+    justify-content: space-between;
     align-items: center;
     max-width: 1100px;
     margin: 0 auto;
@@ -62,17 +62,17 @@ body {
 .nav-menu {
     display: flex;
     list-style: none;
-    gap: 1.5rem; /* Espaçamento entre os itens do menu */
+    gap: 1.5rem; 
 }
 
 .nav-link {
     color: var(--cor-texto);
     text-decoration: none;
-    transition: color 0.3s ease; /* Efeito suave na mudança de cor */
+    transition: color 0.3s ease; 
 }
 
 .nav-link:hover {
-    color: var(--cor-primaria); /* Cor de destaque ao passar o mouse */
+    color: var(--cor-primaria);
 }
 
 
@@ -84,8 +84,7 @@ body {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    padding-top: 80px; /* Espaço para não ficar atrás do header fixo */
-}
+    padding-top: 80px; 
 
 .section h1 {
     font-size: 3rem;
@@ -131,9 +130,8 @@ body {
 }
 
 @media (max-width: 768px) {
-    /* Esconde o menu hambúrguer por padrão em telas maiores (precisamos definir aqui também) */
     .hamburger {
-        display: block; /* Mostra o ícone em telas menores */
+        display: block; 
         cursor: pointer;
     }
 
@@ -149,9 +147,9 @@ body {
     
     .nav-menu {
         position: fixed;
-        left: -100%; /* Começa escondido fora da tela */
-        top: 70px; /* Abaixo do header */
-        flex-direction: column; /* Itens do menu em coluna */
+        left: -100%; 
+        top: 70px;
+        flex-direction: column; 
         background-color: var(--cor-fundo);
         width: 100%;
         text-align: center;
@@ -159,14 +157,13 @@ body {
     }
 
     .nav-menu.active {
-        left: 0; /* Mostra o menu quando a classe 'active' é adicionada */
+        left: 0; 
     }
 
     .nav-item {
         margin: 1.5rem 0;
     }
     
-    /* Animação do ícone hambúrguer para um "X" quando o menu está ativo */
     .hamburger.active .bar:nth-child(2) {
         opacity: 0;
     }
@@ -179,7 +176,6 @@ body {
         transform: translateY(-8px) rotate(-45deg);
     }
 
-    /* Ajustes de fonte para telas menores */
     .section h1 {
         font-size: 2.5rem;
     }
@@ -252,4 +248,5 @@ input:checked + .slider:before {
 
 .slider.round:before {
     border-radius: 50%;
+
 }
