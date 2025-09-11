@@ -14,7 +14,7 @@ document.querySelectorAll(".nav-link").forEach(link => {
         // Previne o comportamento padrão de pular para a âncora
         event.preventDefault();
 
-        // Pega o ID da seção (ex: #projetos)
+        // Pega o ID da seção 
         const targetId = link.getAttribute("href");
         const targetSection = document.querySelector(targetId);
 
@@ -62,4 +62,5 @@ themeSwitch.addEventListener('change', () => {
         // Salva a preferência do usuário
         localStorage.setItem('theme', 'dark');
     }
+
 });
